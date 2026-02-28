@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prathibha | Portfolio</title>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        maroonDark: "#2E0F18",
+        maroon: "#4A1624",
+        maroonSoft: "#6E2437",
+        beige: "#F3E9DC",
+        accent: "#D4AF8C"
+      },
+      fontFamily: {
+        serif: ["Playfair Display", "serif"],
+        sans: ["Inter", "sans-serif"]
+      }
+    }
+  }
+}
+</script>
+
+<style>
+body {
+  background: linear-gradient(135deg,#2E0F18,#4A1624,#6E2437);
+  color: #F3E9DC;
+  overflow-x: hidden;
+}
+.hero-name {
+  font-size: clamp(3rem, 8vw, 6rem);
+  line-height: 1.05;
+}
+.section-title {
+  font-size: 2.3rem;
+}
+section {
+  position: relative;
+}
+section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(212,175,140,0.05), transparent 40%);
+  pointer-events: none;
+}
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: #D4AF8C; border-radius: 10px; }
+</style>
+</head>
+
+<body class="font-sans antialiased">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full z-50 p-6">
+  <div class="max-w-6xl mx-auto flex justify-between items-center bg-maroonDark/70 backdrop-blur-md border border-white/10 px-8 py-4 rounded-2xl shadow-xl">
+    <a href="#intro" class="font-serif text-2xl">PM.</a>
+    <div class="hidden md:flex gap-8 text-sm uppercase tracking-wider">
+      <a href="#skills" class="hover:text-accent transition">Skills</a>
+      <a href="#experience" class="hover:text-accent transition">Experience</a>
+      <a href="#education" class="hover:text-accent transition">Education</a>
+      <a href="#contact" class="hover:text-accent transition">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="intro" class="min-h-screen flex flex-col justify-center px-6 text-center">
+  <div class="max-w-4xl mx-auto">
+
+    <!-- Hello Text -->
+    <p class="uppercase tracking-[0.4em] text-accent text-sm mb-6"
+       data-aos="fade-down">
+      Hello, I'm
+    </p>
+
+    <!-- Name -->
+    <h1 class="hero-name font-serif mb-8"
+        data-aos="fade-up"
+        data-aos-delay="100">
+      PRATHIBHA M
+    </h1>
+
+    <!-- Description -->
+    <p class="text-lg md:text-xl opacity-90 leading-relaxed mb-10 max-w-2xl mx-auto"
+       data-aos="fade-up"
+       data-aos-delay="200">
+      Information Technology undergraduate specializing in Java, Python and SQL. 
+      Focused on building reliable applications through strong problem-solving and analytical thinking.
+    </p>
+
+    <!-- Buttons -->
+    <div class="flex justify-center gap-6"
+         data-aos="fade-up"
+         data-aos-delay="400">
+      <a href="#contact" class="bg-accent text-maroonDark px-8 py-3 rounded-lg font-medium hover:scale-105 transition">
+        Connect
+      </a>
+      <a href="#experience" class="border border-accent px-8 py-3 rounded-lg hover:bg-accent/10 transition">
+        View Work
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-28 px-6 bg-maroonDark/40">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="section-title font-serif mb-16" data-aos="fade-up">Technical Expertise</h2>
+
+    <div class="grid md:grid-cols-3 gap-10 text-base">
+
+      <div class="p-8 bg-maroonDark/60 rounded-2xl shadow-lg"
+           data-aos="zoom-in"
+           data-aos-delay="100">
+        <h3 class="mb-6 font-semibold text-accent">Programming</h3>
+        <p>Java • Python • C • SQL</p>
+      </div>
+
+      <div class="p-8 bg-maroonDark/60 rounded-2xl shadow-lg"
+           data-aos="zoom-in"
+           data-aos-delay="200">
+        <h3 class="mb-6 font-semibold text-accent">Web & Database</h3>
+        <p>HTML5 • Tailwind • React.js • MongoDB</p>
+      </div>
+
+      <div class="p-8 bg-maroonDark/60 rounded-2xl shadow-lg"
+           data-aos="zoom-in"
+           data-aos-delay="300">
+        <h3 class="mb-6 font-semibold text-accent">Tools</h3>
+        <p>Power BI • Android Studio • Firebase • Unity Hub</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="py-28 px-6">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="section-title font-serif mb-16" data-aos="fade-up">Work Experience</h2>
+
+    <div class="space-y-16 text-lg">
+
+      <!-- IoT Project -->
+      <div data-aos="fade-right">
+        <div class="flex justify-between items-start mb-4">
+          <h3 class="text-xl font-semibold text-accent">
+            EV Battery Safety & Gas Detection
+          </h3>
+          <span class="text-sm uppercase tracking-wider bg-accent/20 text-accent px-4 py-1 rounded-full">
+            IoT Project
+          </span>
+        </div>
+        <p class="opacity-90 leading-relaxed">
+          Developed an IoT-based system to monitor battery health and performance,
+          improving diagnostic accuracy and enhancing safety monitoring.
+        </p>
+      </div>
+
+      <!-- Internship -->
+      <div data-aos="fade-left">
+        <div class="flex justify-between items-start mb-4">
+          <h3 class="text-xl font-semibold text-accent">
+            Web Development Intern – Tek Pyramid
+          </h3>
+          <span class="text-sm uppercase tracking-wider bg-accent/20 text-accent px-4 py-1 rounded-full">
+            Internship
+          </span>
+        </div>
+        <p class="opacity-90 leading-relaxed">
+          Built and deployed a responsive music streaming platform with real-time
+          database integration and seamless cross-device support.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+
+
+   <!-- EDUCATION + CERTIFICATIONS (DOUBLE COLUMN) -->
+<section id="education" class="py-32 px-6 bg-maroonDark/40">
+  <div class="max-w-6xl mx-auto">
+
+    <h2 class="section-title font-serif mb-20 text-center"
+        data-aos="fade-up">
+      Education & Certifications
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-16">
+
+      <!-- LEFT: EDUCATION TIMELINE -->
+      <div class="relative border-l-2 border-accent/40 ml-6">
+
+        <div class="mb-16 ml-10 relative" data-aos="fade-right">
+          <span class="absolute -left-[38px] top-2 w-6 h-6 bg-accent rounded-full shadow-lg"></span>
+          <h3 class="text-2xl font-semibold text-accent mb-2">
+            B.E. Information Technology
+          </h3>
+          <p class="opacity-90">
+            Panimalar Engineering College – 2027
+          </p>
+          <div class="mt-4 inline-block bg-accent/20 text-accent px-5 py-2 rounded-full font-medium">
+            CGPA: 8.59 / 10
+          </div>
+        </div>
+
+        <div class="ml-10 relative" data-aos="fade-right" data-aos-delay="200">
+          <span class="absolute -left-[38px] top-2 w-6 h-6 bg-accent rounded-full shadow-lg"></span>
+          <h3 class="text-2xl font-semibold text-accent mb-2">
+            Class XII
+          </h3>
+          <p class="opacity-90">
+            Velammal Matriculation School – 2021
+          </p>
+          <div class="mt-4 inline-block bg-accent/20 text-accent px-5 py-2 rounded-full font-medium">
+            77.97%
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: CERTIFICATIONS -->
+      <div data-aos="fade-left">
+        <h3 class="text-2xl font-semibold mb-8 text-accent">
+          Certifications
+        </h3>
+
+        <div class="space-y-6">
+
+          <div class="bg-maroonSoft/60 p-6 rounded-xl shadow-lg hover:scale-105 transition">
+            Database Management System – NPTEL
+          </div>
+
+          <div class="bg-maroonSoft/60 p-6 rounded-xl shadow-lg hover:scale-105 transition">
+            Power BI Data Analyst – NASSCOM
+          </div>
+
+          <div class="bg-maroonSoft/60 p-6 rounded-xl shadow-lg hover:scale-105 transition">
+            Oracle Cloud Infrastructure Generative AI
+          </div>
+
+          <div class="bg-maroonSoft/60 p-6 rounded-xl shadow-lg hover:scale-105 transition">
+            Google Cloud – Arcade Hero Gen AI
+          </div>
+
+          <div class="bg-maroonSoft/60 p-6 rounded-xl shadow-lg hover:scale-105 transition">
+            Artificial Intelligence & ML – InternPe
+          </div>
+
+        </div>
+
+        <div class="mt-10">
+          <a href="Prathibha_Resume.pdf" download
+             class="bg-accent text-maroonDark px-8 py-3 rounded-xl font-semibold hover:scale-105 transition shadow-lg">
+             Download Resume
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-32 px-6">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="section-title font-serif mb-16" data-aos="fade-up">Let's Work Together</h2>
+
+    <div class="bg-maroonDark/70 backdrop-blur-md rounded-3xl p-14 shadow-2xl grid md:grid-cols-2 gap-16 text-lg"
+         data-aos="zoom-in">
+
+      <div class="space-y-8 text-left">
+
+        <div class="flex items-center gap-5">
+          <div class="bg-accent/20 p-3 rounded-full">
+            <i data-lucide="mail" class="text-accent"></i>
+          </div>
+          <span>prathibhamadan7@gmail.com</span>
+        </div>
+
+        <div class="flex items-center gap-5">
+          <div class="bg-accent/20 p-3 rounded-full">
+            <i data-lucide="phone" class="text-accent"></i>
+          </div>
+          <span>+91 9344672350</span>
+        </div>
+
+        <div class="flex items-center gap-5">
+          <div class="bg-accent/20 p-3 rounded-full">
+            <i data-lucide="map-pin" class="text-accent"></i>
+          </div>
+          <span>Chennai, India</span>
+        </div>
+
+      </div>
+
+      <div class="flex flex-col justify-center space-y-6">
+
+        <a href="https://github.com/prathibha1602" target="_blank"
+           class="flex items-center justify-between bg-maroonSoft px-8 py-4 rounded-xl hover:bg-accent hover:text-maroonDark transition">
+          <div class="flex items-center gap-4">
+            <i data-lucide="github"></i> GitHub
+          </div> →
+        </a>
+
+        <a href="https://www.linkedin.com/in/prathibha-m-499762319/" target="_blank"
+           class="flex items-center justify-between bg-maroonSoft px-8 py-4 rounded-xl hover:bg-accent hover:text-maroonDark transition">
+          <div class="flex items-center gap-4">
+            <i data-lucide="linkedin"></i> LinkedIn
+          </div> →
+        </a>
+
+        <a href="https://leetcode.com/u/prathibha_M/" target="_blank"
+           class="flex items-center justify-between bg-maroonSoft px-8 py-4 rounded-xl hover:bg-accent hover:text-maroonDark transition">
+          <div class="flex items-center gap-4">
+            <i data-lucide="code"></i> LeetCode
+          </div> →
+        </a>
+
+      </div>
+
+    </div>
+
+    <p class="mt-16 text-sm opacity-70">
+      © 2026 Prathibha • Designed with precision
+    </p>
+
+  </div>
+</section>
+
+<script>
+lucide.createIcons();
+AOS.init({
+  duration: 1000,
+  once: true,
+  offset: 100
+});
+</script>
+
+</body>
+</html>
